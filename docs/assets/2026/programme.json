@@ -1,0 +1,1287 @@
+[
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "A1",
+    "image": "niveaux/asymetriques-gaf-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 élément BI et 1 BS",
+      "1 élément des arches des balancés"
+    ],
+    "bonuses": [
+      "(*) 1 élément des arches Balancés (hors sortie)",
+      "1 mvt en 2 parties avec interruption (BI/ BS ou inversement )",
+      "1 élément de l’arche des élans",
+      "1 élément de l’arche venir à l’appui"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "A2",
+    "image": "niveaux/asymetriques-gaf-a2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 élément BI et 1 BS",
+      "1 élément des arches des balancés"
+    ],
+    "bonuses": [
+      "(*) Enchaînement de 2 balancés (av. et arr) aide possible au démarrage du bal. av (hors sortie)",
+      "1 sauter à l’appui",
+      "1 élément de l’arche des élans",
+      "1 pose de pieds à la station debout puis sortie en saut droit vers l’avant"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "B1",
+    "image": "niveaux/asymetriques-gaf-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 élément des arches des balancés",
+      "1 élément des arches venir à l’appui"
+    ],
+    "bonuses": [
+      "(*) Enchaînement de deux balancés (av et ar ou inversement x2) (hors sortie)",
+      "1 élément P2 (min.)",
+      "(*) 1 prise d’élan tour d’appui arrière",
+      "1 changement de barre BI - BS",
+      "1 sortie amenée du balancé arrière"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "B2",
+    "image": "niveaux/asymetriques-gaf-b2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 changement de barre BI-BS",
+      "1 élément des arches des élans",
+      "1 élément des arches venir à l’appui"
+    ],
+    "bonuses": [
+      "(*) Enchaînement de deux balancés (av et ar ou inversement x2) (hors sortie)",
+      "1 élément P3 (min.)",
+      "1 rotation P3 (min.)",
+      "(*) Bascule prise d’élan à l’horizontale (min.)",
+      "1 sortie P3 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "B3",
+    "image": "niveaux/asymetriques-gaf-b3.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 10 éléments",
+      "1 changement de barre BI-BS",
+      "1 élément des arches des balancés",
+      "1 élément des arches venir à l’appui"
+    ],
+    "bonuses": [
+      "(*) 1 élément en balancé av ou arr (hors sortie)",
+      "2 éléments P3 (min.)",
+      "1 rotation P3 (min.)",
+      "(*) Bascule P4 (min.) prise d’élan au-dessus de l’horizontale (min.)",
+      "1 sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "C1",
+    "image": "niveaux/asymetriques-gaf-c1.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 10 éléments",
+      "1 changement de barre BI-BS",
+      "1 élément des arches des balancés",
+      "1 élément des arches des élans"
+    ],
+    "bonuses": [
+      "1 lâcher",
+      "(*) 1 élément en balancé av ou arr (hors sortie)",
+      "1 élément P4 (min.)",
+      "1 rotation P4 (min.)",
+      "(*) 1 élément fini à l’ATR",
+      "1 balancé arrière P2 (élément 116-26) et sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "C2",
+    "image": "niveaux/asymetriques-gaf-c2.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 10 éléments",
+      "1 changement de barre BI-BS",
+      "1 élément des arches des balancés",
+      "1 élément à l’ATR"
+    ],
+    "bonuses": [
+      "1 lâcher",
+      "(*) 1 grand tour",
+      "1 élément P5 (min.)",
+      "1 rotation P4 (min.)",
+      "(*) Bascule avec un élément fini à l’ATR",
+      "1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "asymetriques",
+    "discipline": "GAF",
+    "page": 26,
+    "level": "C3",
+    "image": "niveaux/asymetriques-gaf-c3.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 10 éléments",
+      "1 changement de barre BI-BS ou BS-BI",
+      "1 élément des arches des balancés",
+      "2 éléments à l’ATR"
+    ],
+    "bonuses": [
+      "(*) 1 lâcher P5 (min.)",
+      "1 élément en balancé av ou arr P5 (min.) (hors sortie)",
+      "1 élément P5 (min.)",
+      "1 rotation P6 (min.)",
+      "(*) 1 ATR ou grand tour, avec rotation 180° (min.)",
+      "1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "A1",
+    "image": "niveaux/poutre-gaf-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 acro en poutre haute",
+      "2 sauts"
+    ],
+    "bonuses": [
+      "1 élément de l’arche des pivots",
+      "1 cabriole",
+      "(*) ATR 1 jambe ou placement du dos",
+      "POUTRE MOUSSE : 1 ATR (PR)"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "A2",
+    "image": "niveaux/poutre-gaf-a2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 acro en poutre haute",
+      "2 sauts"
+    ],
+    "bonuses": [
+      "1 demi pivot sur 1 jambe",
+      "1 saut appel 2 pieds",
+      "(*) 1 ATR P2",
+      "POUTRE MOUSSE : ROUE"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "B1",
+    "image": "niveaux/poutre-gaf-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "2 acros en poutre haute",
+      "2 sauts"
+    ],
+    "bonuses": [
+      "1 élément pivot P3 (min.)",
+      "(*) 1 saut P3 (min.)",
+      "(*) 1 acro sur la poutre P2 (min.)",
+      "1 sortie P3 (min.)",
+      "POUTRE MOUSSE : Acro P2 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "B2",
+    "image": "niveaux/poutre-gaf-b2.webp",
+    "common": [
+      "5 arches (min.)",
+      "8 à 10 éléments",
+      "2 acros en poutre haute",
+      "1 pivot P4 (min.)",
+      "1 élément P3 (min.)"
+    ],
+    "bonuses": [
+      "(*) 2 éléments gymniques P3 (min.) dans le mouvement",
+      "1 saut avec écart antéro",
+      "(*) 1 élément acro sur la poutre P3 (min.)",
+      "1 sortie P3 (min.)",
+      "POUTRE MOUSSE : Acro P3 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "B3",
+    "image": "niveaux/poutre-gaf-b3.webp",
+    "common": [
+      "5 arches (min.)",
+      "8 à 10 éléments",
+      "3 acros en poutre haute",
+      "1 pivot P4 (min.)",
+      "1 élément P4 (min.)"
+    ],
+    "bonuses": [
+      "(*) 1 LG ou LM",
+      "1 saut avec écart antéro",
+      "(*) 1 acro sur la poutre P4 (min.)",
+      "1 sortie avec liaison acro",
+      "POUTRE MOUSSE : Acro P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "C1",
+    "image": "niveaux/poutre-gaf-c1.webp",
+    "common": [
+      "5 arches (min.)",
+      "8 à 10 éléments",
+      "3 acros en poutre haute",
+      "1 pivot P4 (min.)",
+      "1 élément P5 (min.)"
+    ],
+    "bonuses": [
+      "(*) 1 LG ou LM dont 2 P3 (min.)",
+      "1 saut avec 1 rotation à 180° (min.)",
+      "(*) 1 LA sur poutre",
+      "1 élément acro P5 (min.) sur la poutre",
+      "1 sortie avec liaison acro",
+      "POUTRE MOUSSE : 1 LA dont 1 élément avec envol"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "C2",
+    "image": "niveaux/poutre-gaf-c2.webp",
+    "common": [
+      "5 arches (min.)",
+      "8 à 10 éléments",
+      "3 acros en poutre haute",
+      "1 pivot P4 (min.)",
+      "1 élément P6 (min.)"
+    ],
+    "bonuses": [
+      "(*) 1 LG ou LM dont 2 P4 (min.)",
+      "1 saut avec 1 rotation à 180°",
+      "(*) 1 LA dont 1 élément avec envol sur poutre",
+      "1 acro avec envol sur la poutre",
+      "1 sortie avec liaison acro dont un élément P4 (min.)",
+      "POUTRE MOUSSE : 1 LA 2 éléments dont 1 salto"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "poutre",
+    "discipline": "GAF",
+    "page": 27,
+    "level": "C3",
+    "image": "niveaux/poutre-gaf-c3.webp",
+    "common": [
+      "5 arches (min.)",
+      "8 à 10 éléments",
+      "3 acros en poutre haute",
+      "1 pivot P4 (min.)",
+      "1 élément P7"
+    ],
+    "bonuses": [
+      "(*) 1 LG ou LM dont 2 P4 (min.)",
+      "1 saut écart avec 1 rotation à 180°",
+      "(*) 1 LA de 2 éléments dont 1 salto sur poutre",
+      "1 salto sur poutre P6 (min.)",
+      "1 sortie avec liaison acro dont 1 élément P5 (min.)",
+      "POUTRE MOUSSE : 1 LA de 2 éléments avec envol dont 1 salto"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "A1",
+    "image": "niveaux/sol-gaf-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 élément de souplesse",
+      "2 acros"
+    ],
+    "bonuses": [
+      "(*) 1 ATR Départ et retour en fente",
+      "1 saut",
+      "1 élément P2",
+      "2 acros de sens différents"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "A2",
+    "image": "niveaux/sol-gaf-a2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 saut",
+      "2 acros"
+    ],
+    "bonuses": [
+      "(*) 1 ATR Départ et retour en fente",
+      "1 saut P2 (min.)",
+      "Sursaut + fente + roue",
+      "2 acros de sens différents"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "B1",
+    "image": "niveaux/sol-gaf-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 à 8 éléments",
+      "1 PG ou 1 FORCE",
+      "1 LA"
+    ],
+    "bonuses": [
+      "1 ATR tenu 2’’ Départ et retour en fente",
+      "(*) 1 LAE dont 1 élément P3 (min.)",
+      "(*) 1 FORCE ou 1 SAUT écart P3 (min.)",
+      "1 élément acro avec envol P3 (min.)",
+      "2 acros de sens différents"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "B2",
+    "image": "niveaux/sol-gaf-b2.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 10 éléments",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P4"
+    ],
+    "bonuses": [
+      "1 LAE dont 1 acro avec appui manuel",
+      "(*) 1 LAE dont 1 élément P4 (min.)",
+      "(*) 1 FORCE ou 1 SAUT écart P3 (min.)",
+      "1 salto en P4",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "B3",
+    "image": "niveaux/sol-gaf-b3.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 10 éléments",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P5"
+    ],
+    "bonuses": [
+      "1 LAE dont 1 salto appel 2 pieds",
+      "(*) 1 LAE dont 1 élément P5",
+      "(*) 1 FORCE ou 1 SAUT écart P4 (min.)",
+      "1 salto en P5",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "C1",
+    "image": "niveaux/sol-gaf-c1.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 12 éléments",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P5 (min.)"
+    ],
+    "bonuses": [
+      "(*) 1 salto position tendue appel 2 pieds",
+      "(*) 1 LAE de 3 éléments différents dont 1 P5 (min.)",
+      "1 FORCE ou 1 SAUT P4 (min.)",
+      "1 élément acro avec envol P5 (min.)",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE",
+      "2 salti appel 2 pieds liés directement ou indirectement"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "C2",
+    "image": "niveaux/sol-gaf-c2.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 12 éléments",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P6 (min.)"
+    ],
+    "bonuses": [
+      "(*) 1 salto avec rotation longitudinale 360°",
+      "(*) 1 LAE de 3 éléments différents dont 1 P5 (min.)",
+      "1 FORCE ou 1 SAUT P5 (min.)",
+      "1 élément acro P6 (min.)",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE",
+      "2 salti appel 2 pieds liés directement ou indirectement"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAF",
+    "page": 28,
+    "level": "C3",
+    "image": "niveaux/sol-gaf-c3.webp",
+    "common": [
+      "4 arches (min.)",
+      "8 à 12 éléments",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P7"
+    ],
+    "bonuses": [
+      "(*) 1 acro avec double rotation longitudinale ou transversale, avec envol",
+      "(*) 1 LAE de 3 éléments différents dont 1 P6 (min.)",
+      "1 FORCE ou 1 SAUT P6 (min.)",
+      "1 élément acro P7",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE",
+      "2 salti liés directement dont 1 P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "Mixte",
+    "page": 29,
+    "level": "A1",
+    "image": "niveaux/saut-mixte-a1.webp",
+    "common": [],
+    "bonuses": [
+      "Saut à 1 m",
+      "Saut tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "GAF",
+    "page": 29,
+    "level": "A2",
+    "image": "niveaux/saut-gaf-a2.webp",
+    "common": [],
+    "bonuses": [
+      "Saut à 1 m",
+      "Saut tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "Mixte",
+    "page": 29,
+    "level": "B1",
+    "image": "niveaux/saut-mixte-b1.webp",
+    "common": [],
+    "bonuses": [
+      "Saut tremplin",
+      "2 sauts à 1,20 m (min.)"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "Mixte",
+    "page": 29,
+    "level": "B2",
+    "image": "niveaux/saut-mixte-b2.webp",
+    "common": [],
+    "bonuses": [
+      "Saut avec rotation longitudinale ou transversale",
+      "Saut avec un élément sur le tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "Mixte",
+    "page": 29,
+    "level": "B3",
+    "image": "niveaux/saut-mixte-b3.webp",
+    "common": [],
+    "bonuses": [
+      "2 sauts de 1er envol différents (1 des 2 sauts min. dans les paliers valorisables) hors nomades",
+      "Saut avec rotation longitudinale ou transversale",
+      "Saut avec un élément sur le tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "GAF",
+    "page": 29,
+    "level": "C1",
+    "image": "niveaux/saut-gaf-c1.webp",
+    "common": [],
+    "bonuses": [
+      "2 sauts de 1er envol différents (1 des 2 sauts min. dans les paliers valorisables) hors nomades",
+      "Saut avec rotation longitudinale ou transversale",
+      "Saut avec un élément sur le tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "Mixte",
+    "page": 29,
+    "level": "C2",
+    "image": "niveaux/saut-mixte-c2.webp",
+    "common": [],
+    "bonuses": [
+      "2 sauts de 1er envol différents (1 des 2 sauts min. dans les paliers valorisables) hors nomades",
+      "Saut avec rotation longitudinale ou transversale",
+      "Saut avec un élément sur le tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "saut",
+    "discipline": "Mixte",
+    "page": 29,
+    "level": "C3",
+    "image": "niveaux/saut-mixte-c3.webp",
+    "common": [],
+    "bonuses": [
+      "2 sauts de 1er envol différents (1 des 2 sauts min. dans les paliers valorisables) hors nomades",
+      "Saut avec rotation longitudinale ou transversale",
+      "Saut avec un élément sur le tremplin"
+    ],
+    "note": "Généralités\n• Chaque gymnaste peut présenter 2 sauts (identiques ou différents). La meilleure note est prise en considération.\n• Le saut doit être annoncé avant d’être exécuté (pas de pénalité en cas d’absence d’annonce).\n• Pour les sauts avec rondade sur tremplin, la protection tremplin est obligatoire (autrement saut non reconnu).\n• Seuls les sauts en Tsukahara peuvent avoir une pose de mains alternative.\n• Pour les sauts avec salto et rotation longitudinale, celle-ci peut être réalisée n’importe quand (ex : lune salto avant demi = lune demi salto arrière).\nLa sécurité du gymnaste doit rester la priorité de l’entraîneur !\nPrécisions\n• Chaque gymnaste peut valider une des valorisations au choix dans son niveau et obtenir 2 points supplémentaires.\n• Je note chaque saut, puis j’applique les fautes, je calcule la note finale PUIS j’ajoute la valorisation sur la meilleure des deux notes.\n• À partir de 13 ans, tremplin-trampoline autorisé avec déduction d’un point.\n• Mini trampoline autorisé pour la saison 2026-2027 avec une pénalité de 1 point.\nle tremplin-trampoline = tremplin pour les moins de 13 ans\nLES SAUTS EN PR (AVEC PILE DE TAPIS NE SONT AUTORISES QU’EN FILIERE RÉGIONALE, JEUNES ET GROUPE)\nValeur des sauts — PR1 : 9 ; PR2 : 10 ; PR3 : 10 ; PR4 : 11 ; P1/P2 : 12 ; P3/P4/P5 : 13 ; P6/P7 : 14 ; Nomades : 12"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAM",
+    "page": 30,
+    "level": "A1",
+    "image": "niveaux/sol-gam-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 élément de l’arche souplesse",
+      "2 acros"
+    ],
+    "bonuses": [
+      "(*) 1 ATR Départ et retour en fente",
+      "1 saut",
+      "1 élément P2",
+      "2 acros de sens différents"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAM",
+    "page": 30,
+    "level": "B1",
+    "image": "niveaux/sol-gam-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 PG ou 1 FORCE",
+      "1 LA"
+    ],
+    "bonuses": [
+      "1 élément des ATR P2 (min.)",
+      "(*) 1 rondade flip",
+      "(*) 1 force ou 1 maitien",
+      "1 saut de mains ou 1 salto avant",
+      "1 LAE dont 1 élément P3 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAM",
+    "page": 30,
+    "level": "B2",
+    "image": "niveaux/sol-gam-b2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément en P4 (min.)"
+    ],
+    "bonuses": [
+      "1 LAE dont 1 acro avec appui manuel",
+      "(*) 1 LAE de 3 éléments différents",
+      "(*) 1 élément de l’arche «ATR FORCE» en P4 (min.)",
+      "1 salto en P4 (min.)",
+      "1 saut P4 (min.) ou 1 élément des cercles P1 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAM",
+    "page": 30,
+    "level": "B3",
+    "image": "niveaux/sol-gam-b3.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P5 (min.)"
+    ],
+    "bonuses": [
+      "1 LAE dont 1 salto avec appui manuel",
+      "(*) 1 LAE dont 1 élément P5 (min.)",
+      "(*) 1 élément de l’arche «ATR FORCE» en P4 (min.)",
+      "1 salto en P5 (min.)",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAM",
+    "page": 30,
+    "level": "C2",
+    "image": "niveaux/sol-gam-c2.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P6 (min.)"
+    ],
+    "bonuses": [
+      "(*) 1 salto avec rotation longitudinale 360°",
+      "(*) 1 LAE de 3 éléments dont 1 élément P5 (min.)",
+      "1 élément de l’arche «ATR FORCE» en P5 (min.)",
+      "1 acro P6 (min.)",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE",
+      "2 salti appel 2 pieds liés directement ou indirectement"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "sol",
+    "discipline": "GAM",
+    "page": 30,
+    "level": "C3",
+    "image": "niveaux/sol-gam-c3.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "1 PG ou 1 FORCE",
+      "2 LA distinctes",
+      "1 élément P7"
+    ],
+    "bonuses": [
+      "(*) 1 acro avec double rotation longitudinale",
+      "(*) 1 LAE de 3 éléments différents dont 1 élément P6 (min.)",
+      "1 élément de l’arche «ATR FORCE» en P6 (min.)",
+      "1 acro P7",
+      "2 acros de sens différents avec envol incorporées ou non dans les LAE",
+      "2 salti liés dont 1 élément en P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "arcons",
+    "discipline": "GAM",
+    "page": 31,
+    "level": "A1",
+    "image": "niveaux/arcons-gam-a1.webp",
+    "common": [
+      "3 arches (min.)",
+      "6 éléments min.",
+      "1 élément sur champignon",
+      "1 position dorsale"
+    ],
+    "bonuses": [
+      "1 élément des élans",
+      "1 élément arche «Champignon» P1 (min.)",
+      "1 cercle sur champignon",
+      "(*) 1 élément arche péda P2 (min.)"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "arcons",
+    "discipline": "GAM",
+    "page": 31,
+    "level": "B1",
+    "image": "niveaux/arcons-gam-b1.webp",
+    "common": [
+      "3 arches (min.)",
+      "6 éléments min.",
+      "1 cercle",
+      "1 élan"
+    ],
+    "bonuses": [
+      "Utiliser 2 parties de cheval en réalisant 1 élément sur chaque",
+      "1 élément arche «péda» P3 (min.)",
+      "(*) 3 cercles (min.) sur champignon",
+      "1 élément élan P2 (min.)",
+      "(*) 1 élément P4 (min. hors arche champignon)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "arcons",
+    "discipline": "GAM",
+    "page": 31,
+    "level": "B2",
+    "image": "niveaux/arcons-gam-b2.webp",
+    "common": [
+      "3 arches (min.)",
+      "6 éléments min.",
+      "3 cercles enchainés",
+      "1 élan",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "(*) 1 cercle",
+      "1 cercle transversal",
+      "1 élément «cercle» sur champignon P4 (5 cercles consécutifs)",
+      "(*)1 élément élan P4 (min.)",
+      "1 sortie P2 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "arcons",
+    "discipline": "GAM",
+    "page": 31,
+    "level": "B3",
+    "image": "niveaux/arcons-gam-b3.webp",
+    "common": [
+      "3 arches (min.)",
+      "6 éléments min.",
+      "1 transversal",
+      "1 élan",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "1 élément arche cercle latéral P3 (min.)",
+      "(*) 2 transversaux enchainés",
+      "(*) Enchaîner au champignon 5 cercles + 1 élément P4 (min.) de l’arche CHAMPI",
+      "1 élément élan P4 (min.)",
+      "1 sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "arcons",
+    "discipline": "GAM",
+    "page": 31,
+    "level": "C2",
+    "image": "niveaux/arcons-gam-c2.webp",
+    "common": [
+      "3 arches (min.)",
+      "7 éléments min.",
+      "3 éléments des cercles",
+      "1 élan",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "1 élément arche cercle latéral P4 (min.)",
+      "(*) 3 transversaux enchaînés",
+      "3 éléments P4 (min.) de champignon (en 1 passage)",
+      "1 élément élan P4 (min.)",
+      "(*) 1 changement de face",
+      "1 sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "arcons",
+    "discipline": "GAM",
+    "page": 31,
+    "level": "C3",
+    "image": "niveaux/arcons-gam-c3.webp",
+    "common": [
+      "3 arches (min.)",
+      "7 éléments min.",
+      "3 éléments des cercles",
+      "1 élan",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "(*) 1 élément arche cercle latéral P5 (min.)",
+      "(*) 1 élément arche cercles transversaux P4 (min.)",
+      "1 élément P5 (min.)",
+      "1 élément élan P5 (min.)",
+      "1 élément arche cercles transversaux P3 (min.)",
+      "1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "anneaux",
+    "discipline": "GAM",
+    "page": 32,
+    "level": "A1",
+    "image": "niveaux/anneaux-gam-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 élément de la famille des maintiens",
+      "1 élément P2 (min.)"
+    ],
+    "bonuses": [
+      "1 maintien P2",
+      "1 élément arche suspension P2 min.",
+      "(*) Enchaîner 6 balancés",
+      "Utilisation des sangles"
+    ],
+    "note": "Généralité : adaptation de la hauteur sur les trois premiers niveaux"
+  },
+  {
+    "apparatus": "anneaux",
+    "discipline": "GAM",
+    "page": 32,
+    "level": "B1",
+    "image": "niveaux/anneaux-gam-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 suspension P2 (min.)",
+      "1 élément P3 (min.)"
+    ],
+    "bonuses": [
+      "1 force P3 (min.)",
+      "1 élément arche suspension P2 min.",
+      "(*) Enchaîner 6 balancés",
+      "(*) 1 élément des ATR P2 (min.)",
+      "1 dislocaction"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5\nGénéralité : adaptation de la hauteur sur les trois premiers niveaux"
+  },
+  {
+    "apparatus": "anneaux",
+    "discipline": "GAM",
+    "page": 32,
+    "level": "B2",
+    "image": "niveaux/anneaux-gam-b2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 dislocation",
+      "1 élément P4 (min.)",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "(*) 1 maintien P3 (min.)",
+      "1 établissement de la suspension à l’appui P3 (min.)",
+      "2 dislocations de sens différents",
+      "(*) 1 élément des ATR P3 (min.)",
+      "1 sortie P3 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5\nGénéralité : adaptation de la hauteur sur les trois premiers niveaux"
+  },
+  {
+    "apparatus": "anneaux",
+    "discipline": "GAM",
+    "page": 32,
+    "level": "B3",
+    "image": "niveaux/anneaux-gam-b3.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "Enchaîner 2 dislocations",
+      "1 élément P5 (min.)",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "1 maintien P3 (min.)",
+      "1 établissement de la suspension à l’appui P4 (min.)",
+      "1 descente (lune / soleil) de l’ATR P3 (min.)",
+      "(*) 1 élément des ATR P4 (min.)",
+      "(*) 1 sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "anneaux",
+    "discipline": "GAM",
+    "page": 32,
+    "level": "C2",
+    "image": "niveaux/anneaux-gam-c2.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "Exécuter une descente (lune ou soleil)",
+      "1 élément P5 (min.)",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "(*) 1 maintien P5 (min.)",
+      "1 établissement de la suspension à l’appui P4 (min.)",
+      "(*) Enchaîner directement 1 élément derrière 1 descente (lune / soleil)",
+      "1 élément des ATR P5 (min.)",
+      "1 élément P5 (min.)",
+      "1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "anneaux",
+    "discipline": "GAM",
+    "page": 32,
+    "level": "C3",
+    "image": "niveaux/anneaux-gam-c3.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "1 élément à l’ATR tenu",
+      "1 élément P6 (min.)",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "(*) 1 maintien P6 (min.)",
+      "1 élément P5 (min.)",
+      "Enchaîner directement 1 élément P4 derrière 1 descente (lune / soleil)",
+      "1 élément P7",
+      "Réaliser 1 grand tour",
+      "(*) 1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "paralleles",
+    "discipline": "GAM",
+    "page": 33,
+    "level": "A1",
+    "image": "niveaux/paralleles-gam-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 Maintiens",
+      "1 élément P2 (min.)"
+    ],
+    "bonuses": [
+      "Enchaîner 4 balancés en suspension",
+      "(*) Enchaîner 6 balancés en appui",
+      "Appuis / Maintiens P2",
+      "1 travail sur porte-mains (PR)"
+    ],
+    "note": ""
+  },
+  {
+    "apparatus": "paralleles",
+    "discipline": "GAM",
+    "page": 33,
+    "level": "B1",
+    "image": "niveaux/paralleles-gam-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "Enchaînement sans retour au sol",
+      "1 élément P3 (min.)"
+    ],
+    "bonuses": [
+      "Enchaîner 4 balancés en suspension",
+      "Enchaîner 6 balancés en appui",
+      "(*) Appuis / Maintiens P3 (min.)",
+      "(*) 1 passage à l’ATR P2 (min.)",
+      "1 élément brachial"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "paralleles",
+    "discipline": "GAM",
+    "page": 33,
+    "level": "B2",
+    "image": "niveaux/paralleles-gam-b2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 ATR tenu sur les parallèles",
+      "1 élément P4 (min.)",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "1 élan en suspension P3 (min.)",
+      "(*) 1 montée en force à l’ATR",
+      "de l'ATR 1/2 tour à l'ATR",
+      "1 brachial P3 (min.)",
+      "(*) 1 sortie avec salto P3 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "paralleles",
+    "discipline": "GAM",
+    "page": 33,
+    "level": "B3",
+    "image": "niveaux/paralleles-gam-b3.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "1 ATR tenu sur les parallèles",
+      "1 élément P4 (min.)",
+      "1 sortie avec salto"
+    ],
+    "bonuses": [
+      "(*) 1 élan en suspension P4 (min.)",
+      "1 montée en force à l’ATR tenu P3 (min.)",
+      "de l’ATR 1/2 tour à l’ATR P3 (min.)",
+      "1 élément P4 (min.)",
+      "(*) 1 sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5"
+  },
+  {
+    "apparatus": "paralleles",
+    "discipline": "GAM",
+    "page": 33,
+    "level": "C2",
+    "image": "niveaux/paralleles-gam-c2.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "1 ATR 1/2 tour sur les parallèles",
+      "1 élément P5 (min.)",
+      "1 sortie avec salto"
+    ],
+    "bonuses": [
+      "(*) 1 élan en suspension P5 (min.)",
+      "1 montée en force à l’ATR tenu P4 (min.)",
+      "de l’ATR 1/2 tour à l’ATR P4 (min.)",
+      "1 élément P5 (min.)",
+      "(*) 1 élément en appui avec rotation longitudinale 360° P4 (min.)",
+      "1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "paralleles",
+    "discipline": "GAM",
+    "page": 33,
+    "level": "C3",
+    "image": "niveaux/paralleles-gam-c3.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "1 ATR 1/2 tour sur les parallèles",
+      "1 élément P6 (min.)",
+      "1 sortie avec salto"
+    ],
+    "bonuses": [
+      "1 élan en suspension P5 (min.)",
+      "1 salto à lappui P5 (min.)",
+      "1 élément des appuis et maintien P5 (min.)",
+      "1 élément P6 (min.)",
+      "(*) 1 élément en appui avec rotation longitudinale 360° P4 (min.)",
+      "(*) 1 sortie P6 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6"
+  },
+  {
+    "apparatus": "fixe",
+    "discipline": "GAM",
+    "page": 34,
+    "level": "A1",
+    "image": "niveaux/fixe-gam-a1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "Enchaîner 6 balancés",
+      "1 élément PR"
+    ],
+    "bonuses": [
+      "Réaliser les 2 courbes PR",
+      "(*) 1 balancé à 45° au-dessus de l’horizontale",
+      "1 rotation",
+      "1 appui / élan"
+    ],
+    "note": "Sangles obligatoires\nPossibilité pour l’entraîneur d’aider au premier balancé. Généralité : adaptation de la hauteur sur les trois premiers niveaux."
+  },
+  {
+    "apparatus": "fixe",
+    "discipline": "GAM",
+    "page": 34,
+    "level": "B1",
+    "image": "niveaux/fixe-gam-b1.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "Enchaîner 6 balancés",
+      "1 élément P2"
+    ],
+    "bonuses": [
+      "(*) 1 appui / élan P2 (min.)",
+      "Enchainer 6 balancés",
+      "(*) 1 rotation P2 (min.)",
+      "1 élément P2 (min.)",
+      "1 rotation P1 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5\nPossibilité pour l’entraîneur d’aider au premier balancé. Généralité : adaptation de la hauteur sur les trois premiers niveaux."
+  },
+  {
+    "apparatus": "fixe",
+    "discipline": "GAM",
+    "page": 34,
+    "level": "B2",
+    "image": "niveaux/fixe-gam-b2.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "Exécuter un grand tour",
+      "Un élément P3",
+      "Changement de prise"
+    ],
+    "bonuses": [
+      "(*) 1 grand tour",
+      "(*) 1 changement de face P2 (min.)",
+      "1 rotation P3 (min.)",
+      "1 élément P3 (min.)",
+      "1 sortie P3 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5\nPossibilité pour l’entraîneur d’aider au premier balancé. Généralité : adaptation de la hauteur sur les trois premiers niveaux."
+  },
+  {
+    "apparatus": "fixe",
+    "discipline": "GAM",
+    "page": 34,
+    "level": "B3",
+    "image": "niveaux/fixe-gam-b3.webp",
+    "common": [
+      "4 arches (min.)",
+      "6 éléments min.",
+      "Un lâcher",
+      "1 élément P4",
+      "Changement de prise"
+    ],
+    "bonuses": [
+      "(*) 1 grand tour arrière avec rotation longitudinale 180°",
+      "1 changement de face P3 (min.)",
+      "(*) 1 rotation P3 (min.)",
+      "1 élément P4 (min.)",
+      "1 sortie P4 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 5\nSangles facultatives pour les filières jeunes - pas de sangles pour les filières nationales"
+  },
+  {
+    "apparatus": "fixe",
+    "discipline": "GAM",
+    "page": 34,
+    "level": "C2",
+    "image": "niveaux/fixe-gam-c2.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "Un lâcher",
+      "Un élément P5",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "(*) 1 grand tour avec rotation longitudinale 360°",
+      "Exécuter 1 lâcher P6",
+      "1 rotation P4 (min.)",
+      "1 élément P4 (min.)",
+      "Exécuter 1 lâché P4 (min.)",
+      "(*) 1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6\nSangles facultatives pour les filières jeunes - pas de sangles pour les filières nationales"
+  },
+  {
+    "apparatus": "fixe",
+    "discipline": "GAM",
+    "page": 34,
+    "level": "C3",
+    "image": "niveaux/fixe-gam-c3.webp",
+    "common": [
+      "4 arches (min.)",
+      "7 éléments min.",
+      "Un lâcher",
+      "1 élément P6",
+      "1 sortie"
+    ],
+    "bonuses": [
+      "1 grand tour avec rotation longitudinale 360°",
+      "(*) Exécuter 1 lâché P6 (min.)",
+      "(*) 1 rotation P6 (min.)",
+      "1 élément P6 (min.)",
+      "Exécuter 1 lâché",
+      "1 sortie P5 (min.)"
+    ],
+    "note": "CHOISIR 4 VALORISATIONS PARMI LES 6\nSangles facultatives pour les filières jeunes - pas de sangles pour les filières nationales"
+  }
+]

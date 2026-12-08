@@ -1,3 +1,6 @@
 /build
 /out
 *.pdf
+/tools/__pycache__/
+/tests/__pycache__/
+.vscode
